@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rincón recóndito | Antología</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <h1>Rincón recóndito</h1>
+    <p class="subtitle">Mis poemas en una sola página</p>
+  </header>
+
+  <main class="container">
+    <article class="glass-card lector">
+      <h2 id="titulo-poema"></h2>
+      <p class="meta" id="meta-poema"></p>
+      <div id="cuerpo-poema" class="cuerpo-poema"></div>
+      <button class="btn" onclick="copiarEnlace()">Copiar enlace</button>
+    </article>
+
+    <section class="catalogo">
+      <div class="barra-catalogo">
+        <h3>Todos los poemas (<span id="contador">0</span>)</h3>
+        <input type="text" id="buscador" placeholder="Buscar título o verso..." oninput="filtrar()">
+      </div>
+      <div id="lista-poemas" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Rincón recóndito</p>
+  </footer>
+
+  <script src="poemas.js"></script>
+</body>
+</html> 
