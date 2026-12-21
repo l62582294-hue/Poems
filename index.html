@@ -1,42 +1,118 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>poemas de amor, melancolía y nostálgicos</title>
-  <meta name="description" content="Antología poética Rincón recóndito con poemas originales y lectura en línea.">
-<link rel="canonical" href="https://162582294-hue.github.io/Poems/">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poemas en un Rincón recóndito</title>
+  <meta name="description" content="Poemas en un Rincón recóndito: antología personal de versos, fragmentos y reflexiones en GitHub Pages." />
+  <meta property="og:title" content="Poemas en un Rincón recóndito" />
+  <meta property="og:description" content="Antología personal de poesía y versos." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="stars" aria-hidden="true"></div>
+  <div class="topbar-note">✦ Poemas en un Rincón recóndito</div>
 
   <header class="site-header">
-    <h1>Rincón recóndito</h1>
-    <p class="subtitle">Mis poemas en una sola página</p>
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">✒</span>
+        <span class="brand-name">Poemas en un Rincón recóndito</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#indice">Colección</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#favoritos">Favoritos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="https://github.com/l62582294-hue/poems" target="_blank" rel="noopener noreferrer" class="repo-pill">GitHub / poems</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="container">
-    <article class="glass-card lector">
-      <h2 id="titulo-poema"></h2>
-      <p class="meta" id="meta-poema"></p>
-      <div id="cuerpo-poema" class="cuerpo-poema"></div>
-      <button class="btn" onclick="copiarEnlace()">Copiar enlace</button>
-    </article>
+  <main class="layout" id="top">
+    <aside class="sidebar" id="indice" aria-label="Índice de poemas">
+      <div class="sidebar-card">
+        <div class="sidebar-head">
+          <h2>Índice de Poemas</h2>
+        </div>
 
-    <section class="catalogo">
-      <div class="barra-catalogo">
-        <h3>Todos los poemas (<span id="contador">0</span>)</h3>
-        <input type="text" id="buscador" placeholder="Buscar título o verso..." oninput="filtrar()">
+        <label class="search-wrap" for="searchInput">
+          <input id="searchInput" type="search" placeholder="Buscar poema..." autocomplete="off" />
+        </label>
+
+        <ul class="poem-list" id="poemList"></ul>
+
+        <button type="button" class="show-all-btn" id="toggleAllBtn">
+          + Ver todos (<span id="totalCount">0</span> poemas)
+        </button>
       </div>
-      <div id="lista-poemas" class="grid"></div>
+    </aside>
+
+    <section class="content-col">
+      <article class="poem-card" id="sobre-mi">
+        <div class="poem-header">
+          <h1 class="poem-title" id="poemTitle">Cargando...</h1>
+          <div class="poem-meta-top">
+            <span class="tag-pill" id="poemTag">Nostalgia</span>
+            <span class="poem-date" id="poemDate"></span>
+          </div>
+        </div>
+
+        <div class="poem-body" id="poemBody"></div>
+
+        <footer class="poem-footer">
+          <span class="read-time" id="readTime">Lectura: 1 min</span>
+          <div class="actions">
+            <button type="button" class="action-btn like-btn" id="likeBtn" aria-pressed="false">
+              ♥ <span id="likeCount">0</span>
+            </button>
+            <button type="button" class="action-btn" id="saveBtn" aria-pressed="false" title="Guardar">
+              Guardar
+            </button>
+            <button type="button" class="action-btn" id="shareBtn" title="Copiar enlace">
+              Compartir
+            </button>
+          </div>
+        </footer>
+      </article>
+
+      <section class="comments-card" id="categorias" aria-label="Comentarios">
+        <div class="comments-head">
+          <h3>Comentarios</h3>
+          <span class="comments-hint">Hilo conectado a GitHub Discussions</span>
+        </div>
+
+        <div id="giscusContainer">
+          <!-- Reemplaza data-repo-id y data-category-id con los de giscus.app -->
+          <script
+            src="https://giscus.app/client.js"
+            data-repo="l62582294-hue/poems"
+            data-repo-id="TU_REPO_ID"
+            data-category="General"
+            data-category-id="TU_CATEGORY_ID"
+            data-mapping="specific"
+            data-term="atardecer-de-invierno"
+            data-strict="0"
+            data-reactions-enabled="1"
+            data-emit-metadata="0"
+            data-input-position="bottom"
+            data-theme="light"
+            data-lang="es"
+            crossorigin="anonymous"
+            async>
+          </script>
+        </div>
+      </section>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>© 2026 Rincón recóndito</p>
+  <footer class="site-footer" id="favoritos">
+    <span>Poemas en un Rincón recóndito · Antología personal en GitHub Pages · Hecho con ♥</span>
   </footer>
 
-  <script src="poemas.js"></script>
+  <script src="app.js"></script>
 </body>
-</html> 
+</html>
