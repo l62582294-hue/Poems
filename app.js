@@ -2,22 +2,42 @@ const SITE_TITLE = "Poemas en un Rincón recóndito";
 
 const POEMS = [
   {
-    id: "atardecer-de-invierno",
-    title: "Atardecer de Invierno",
-    category: "Nostalgia",
-    badgeClass: "badge-nostalgia",
-    date: "Escrito en diciembre",
+    id: "Inmensa espera",
+    title: "Inmensa espera",
+    category: "Destello",
+    badgeClass: "badge-Destello",
+    date: "Rincón recóndito",
     readTime: "Lectura: 1 min",
-    likes: 14,
-    body: `El sol se esconde entre las ramas frías,
-un hilo de oro que la tarde teje,
-mientras el viento en su vaivén deshoja
-la última luz que el horizonte cede.
+    likes: 190,
+    body:
+`Cuánto tiempo es el que se ha perdido...
+Tu aroma en mí se profundizó,
+alarmaron a mis sentidos,
+conquistó a mi corazón.
 
-¿Adónde van los días que no vuelven?
-¿Quién guarda el eco de lo que callamos?
-Queda la sombra de lo que quisimos,
-la calma breve que al final hallamos.`
+La frialdad me quiere acabar,
+la esperanza cálida se desvanece;
+tanto frío, cuánta tempestad,
+y en mi mente yaces presente.
+
+Anhelo tus brillantes ojos...
+ansío tu querer...
+Habla entonces, mi corazón:
+"Si no eres tú, nadie podrá ser."
+
+Cuán lejanos pueden estar
+aquellos sueños que dicen que se hacen realidad...
+Un soñador ya no puede soñar
+si su mente vacía está.
+
+Inmensa es la espera,
+oscuras y tristes las noches,
+pero eres tú quien se presenta
+como una estrella y luz ferviente.`
+
+
+
+
   },
   {
     id: "silencio-entre-la-lluvia",
@@ -33,17 +53,32 @@ y en el rincón más tibio de la casa
 aprende a respirar la soledad.`
   },
   {
-    id: "hojas-de-otono",
-    title: "Hojas de Otoño",
-    category: "Naturaleza",
-    badgeClass: "badge-naturaleza",
-    date: "Sendero sur",
+    id: "Enamorados",
+    title: "Enamorados",
+    category: "Amor",
+    badgeClass: "badge-Amor",
+    date: "Rincón recóndito",
     readTime: "Lectura: 1 min",
-    likes: 11,
-    body: `No caen por vencidas, sino leves,
-cumpliendo el pacto antiguo del color,
-mientras el valle guarda en su memoria
-el verde que ayer mismo nos cubrió.`
+    likes: 110,
+    body:
+`Hogar es, porque acogidos se sienten,
+se miran y disfrutan;
+late el corazón fuerte y no miente,
+son enamorados, que a pesar de todo se gustan.
+
+Crean versos de miel, tan dulces;
+cada palabra aún más melosa que la otra
+recorren lugares llenos de luces
+recorren esos lugares que los complementan.
+
+Miran al cielo, piden buenos deseos,
+buscan una vida "juntos por siempre"
+quieren ser libres, no ser presos
+de multicolor las flores florecen
+
+Se embarcan en odiseas...
+guardan sus retratos...
+miran a la tempestad como atardecer soleado`
   },
   {
     id: "el-rumor-del-mar",
